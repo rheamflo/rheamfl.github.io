@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Rhea Flores — IT Specialist, Project Manager & UX/UI enthusiast based in New Jersey." />
+  <title>Rhea Flores — Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#hero" class="nav-logo">Rhea<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="hero">
+    <div class="hero-bg-shape" aria-hidden="true"></div>
+    <div class="hero-bg-dots" aria-hidden="true"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Based in Dunellen, NJ</p>
+      <h1 class="hero-name">Rhea <strong>Flores<em>.</em></strong></h1>
+      <p class="hero-role">IT Specialist &amp; Project Manager</p>
+      <p class="hero-desc">
+        Information Technology &amp; Informatics student at Rutgers University — passionate about
+        UX/UI design, digital accessibility, and building meaningful products that put people first.
+      </p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-secondary">Get in Touch</a>
+      </div>
+      <div class="hero-meta">
+        <div class="hero-meta-item">
+          <span class="meta-value">3<span>+</span></span>
+          <span class="meta-label">Years Experience</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="meta-value">10<span>+</span></span>
+          <span class="meta-label">Tech Skills</span>
+        </div>
+        <div class="hero-meta-item">
+          <span class="meta-value">5<span>+</span></span>
+          <span class="meta-label">Leadership Roles</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="section-header reveal">
+      <div class="section-header-inner">
+        <h2 class="section-heading">About</h2>
+        <span class="section-rule"></span>
+      </div>
+    </div>
+    <div class="section-body">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="reveal reveal-delay-1">
+            I'm a senior at Rutgers University pursuing a B.A. in Information Technology and Informatics,
+            with minors in Business Administration and Economics. I thrive at the intersection of
+            technology, design, and human experience.
+          </p>
+          <blockquote class="about-highlight reveal reveal-delay-2">
+            "I believe accessible, thoughtfully designed technology can genuinely change how
+            people interact with the world."
+          </blockquote>
+          <p class="reveal reveal-delay-3">
+            From resolving enterprise IT issues for the Rutgers community to leading product
+            management fellowships and orchestrating large-scale events, I bring a detail-oriented,
+            collaborative approach to every challenge.
+          </p>
+          <p class="reveal reveal-delay-4">
+            When I'm not coding or designing, you'll find me organizing philanthropy events with
+            Kappa Phi Lambda or cheering on RUDM dancers raising money for the Embrace Kids Foundation.
+          </p>
+        </div>
+        <div class="about-right">
+          <div class="about-card reveal reveal-delay-1">
+            <p class="about-card-label">Education</p>
+            <p class="about-card-value">B.A. Information Technology &amp; Informatics</p>
+            <p class="about-card-sub">Rutgers University &middot; Expected May 2026</p>
+            <p class="about-card-sub" style="margin-top:6px;font-size:0.78rem;">Minors: Business Administration &middot; Economics</p>
+          </div>
+          <div class="about-card reveal reveal-delay-2">
+            <p class="about-card-label">Location</p>
+            <p class="about-card-value">Dunellen, NJ</p>
+            <p class="about-card-sub">Open to opportunities in NJ &amp; NYC metro area</p>
+          </div>
+          <div class="about-card reveal reveal-delay-3">
+            <p class="about-card-label">Current Role</p>
+            <p class="about-card-value">Project Manager &amp; Analytics Intern</p>
+            <p class="about-card-sub">Diaza Football &middot; January 2026 &ndash; Present</p>
+          </div>
+          <div class="about-card reveal reveal-delay-4">
+            <p class="about-card-label">Focus Areas</p>
+            <p class="about-card-value">UX/UI &middot; Accessibility &middot; Agile PM</p>
+            <p class="about-card-sub">Designing inclusive, human-centred digital experiences</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="section-header reveal">
+      <div class="section-header-inner">
+        <h2 class="section-heading">Experience</h2>
+        <span class="section-rule"></span>
+      </div>
+    </div>
+    <div class="section-body">
+      <div class="experience-tabs reveal reveal-delay-1">
+        <button class="exp-tab active" data-tab="professional">Professional</button>
+        <button class="exp-tab" data-tab="leadership">Leadership</button>
+      </div>
+      <div class="exp-panel active" id="panel-professional">
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-date">Jan 2026 &ndash; Present</div>
+            <div class="timeline-body">
+              <p class="timeline-role">Project Manager, Event Operations &amp; Backend Analytics Intern</p>
+              <p class="timeline-org">Diaza Football <span>&middot; Linden, NJ</span></p>
+              <ul class="timeline-desc">
+                <li>Support cross-functional event operations, logistics, and supply chain initiatives, collaborating with account managers and warehouse teams.</li>
+                <li>Assist with backend analytics, process documentation, and operational planning across events and fulfillment through SmartSheet, Shopify, and Odoo.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-date">Apr 2024 &ndash; Jan 2026</div>
+            <div class="timeline-body">
+              <p class="timeline-role">Information Technology Specialist (Level II)</p>
+              <p class="timeline-org">Rutgers Office of Information Technology <span>&middot; Piscataway, NJ</span></p>
+              <ul class="timeline-desc">
+                <li>Delivered technical support for Rutgers enterprise systems to faculty, staff, and students, resolving 20&ndash;30 daily support requests via phone, chat, and email.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="exp-panel" id="panel-leadership">
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-date">Oct 2025 &ndash; Present</div>
+            <div class="timeline-body">
+              <p class="timeline-role">Event Logistics Captain</p>
+              <p class="timeline-org">Rutgers University Dance Marathon (RUDM) <span>&middot; New Brunswick, NJ</span></p>
+              <ul class="timeline-desc">
+                <li>Manage logistical planning and execution of large-scale RUDM events, developing a Critical Path Network to coordinate load-in, setup, and breakdown across multiple campus venues.</li>
+                <li>Collaborate with cross-functional teams and vendors to streamline operations, improve accessibility, and ensure smooth participant experiences aligned with the Embrace Kids Foundation mission.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-1">
+            <div class="timeline-date">Nov 2024 &ndash; May 2025</div>
+            <div class="timeline-body">
+              <p class="timeline-role">VP of Product Management Fellowship &amp; Education Director</p>
+              <p class="timeline-org">Rutgers Blueprint <span>&middot; New Brunswick, NJ</span></p>
+              <ul class="timeline-desc">
+                <li>Directed a cross-functional team of product management fellows to develop a student-support web application.</li>
+                <li>Supervised roadmap development and sprint planning while conducting training sessions on agile methodologies, user-story mapping, and stakeholder communication.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal reveal-delay-2">
+            <div class="timeline-date">May 2023 &ndash; Present</div>
+            <div class="timeline-body">
+              <p class="timeline-role">Secretary &amp; Philanthropy Chair</p>
+              <p class="timeline-org">Kappa Phi Lambda Sorority <span>&middot; New Brunswick, NJ</span></p>
+              <ul class="timeline-desc">
+                <li>Managed timelines, task assignments, and cross-team coordination for chapter initiatives and events with 100+ attendees.</li>
+                <li>Raised over $1,500 for Sierra House by designing marketing materials, negotiating partnerships, and leading event logistics.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="section-header reveal">
+      <div class="section-header-inner">
+        <h2 class="section-heading">Projects</h2>
+        <span class="section-rule"></span>
+      </div>
+    </div>
+    <div class="section-body">
+      <div class="projects-grid">
+        <div class="project-card reveal">
+          <span class="project-tag">Frontend Dev</span>
+          <h3 class="project-title">Personal Portfolio Website</h3>
+          <p class="project-sub">Independent Project &middot; 2025</p>
+          <p class="project-desc">Built a responsive personal portfolio to highlight achievements, leadership, and experience in an interactive and accessible format. Applied WCAG accessibility standards and ARIA roles to ensure screen-reader compatibility across all devices.</p>
+          <div class="project-pills">
+            <span class="pill">HTML</span><span class="pill">CSS</span><span class="pill">JavaScript</span><span class="pill">WCAG / ARIA</span><span class="pill">Responsive Design</span>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-1">
+          <span class="project-tag">Product Design</span>
+          <h3 class="project-title">ScarletSpace</h3>
+          <p class="project-sub">Rutgers Blueprint &middot; 2024</p>
+          <p class="project-desc">Collaborated on the design of a mock web application simulating a student resource platform. Led user research, feature prioritization, and wireframing to create an intuitive, student-centred experience that streamlines access to campus support services.</p>
+          <div class="project-pills">
+            <span class="pill">UX Research</span><span class="pill">Figma</span><span class="pill">Agile / Scrum</span><span class="pill">User Story Mapping</span><span class="pill">Wireframing</span>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-2">
+          <span class="project-tag">Event Operations</span>
+          <h3 class="project-title">RUDM Large-Scale Event Planning</h3>
+          <p class="project-sub">Rutgers University Dance Marathon &middot; 2025&ndash;Present</p>
+          <p class="project-desc">Developed a Critical Path Network to coordinate load-in, setup, and breakdown across multiple campus venues raising funds for the Embrace Kids Foundation. Streamlined vendor coordination and improved overall participant accessibility.</p>
+          <div class="project-pills">
+            <span class="pill">Critical Path Method</span><span class="pill">SmartSheet</span><span class="pill">Cross-functional Teams</span><span class="pill">Vendor Management</span>
+          </div>
+        </div>
+        <div class="project-card reveal reveal-delay-3">
+          <span class="project-tag">Nonprofit &amp; Marketing</span>
+          <h3 class="project-title">Sierra House Fundraising Campaign</h3>
+          <p class="project-sub">Kappa Phi Lambda &middot; 2023&ndash;Present</p>
+          <p class="project-desc">Designed and executed a fundraising campaign for Sierra House, a local nonprofit. Created marketing materials, negotiated partnerships, and led end-to-end event logistics &mdash; raising over $1,500 while growing chapter community engagement.</p>
+          <div class="project-pills">
+            <span class="pill">Canva</span><span class="pill">Event Logistics</span><span class="pill">Partnership Negotiation</span><span class="pill">Marketing</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="section-header reveal">
+      <div class="section-header-inner">
+        <h2 class="section-heading">Skills</h2>
+        <span class="section-rule"></span>
+      </div>
+    </div>
+    <div class="section-body">
+      <div class="skills-layout">
+        <div class="skills-group reveal">
+          <p class="skills-group-title">Languages &amp; Tools</p>
+          <div class="skill-list">
+            <span class="skill-chip">HTML</span><span class="skill-chip">CSS</span><span class="skill-chip">JavaScript</span><span class="skill-chip">Python</span><span class="skill-chip">SQL</span><span class="skill-chip">Tableau</span><span class="skill-chip">Figma</span><span class="skill-chip">Trello</span><span class="skill-chip">Canva</span>
+          </div>
+        </div>
+        <div class="skills-group reveal reveal-delay-1">
+          <p class="skills-group-title">Frameworks &amp; Platforms</p>
+          <div class="skill-list">
+            <span class="skill-chip">Web Accessibility (WCAG)</span><span class="skill-chip">ARIA</span><span class="skill-chip">Google Workspace</span><span class="skill-chip">Microsoft Office</span><span class="skill-chip">SmartSheet</span><span class="skill-chip">Shopify</span><span class="skill-chip">Odoo</span>
+          </div>
+        </div>
+        <div class="skills-group reveal reveal-delay-2">
+          <p class="skills-group-title">Areas of Interest</p>
+          <div class="interests-list">
+            <span class="interest-item">UX / UI Design</span>
+            <span class="interest-item">Digital Accessibility</span>
+            <span class="interest-item">Data Visualization</span>
+            <span class="interest-item">Agile Project Management</span>
+            <span class="interest-item">Event Operations &amp; Logistics</span>
+          </div>
+        </div>
+        <div class="skills-group reveal reveal-delay-3">
+          <p class="skills-group-title">Soft Skills</p>
+          <div class="skill-list">
+            <span class="skill-chip">Cross-functional Leadership</span><span class="skill-chip">Stakeholder Communication</span><span class="skill-chip">Sprint Planning</span><span class="skill-chip">User Research</span><span class="skill-chip">Process Documentation</span><span class="skill-chip">Vendor Negotiation</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="section-header section-header--dark reveal">
+      <div class="section-header-inner">
+        <h2 class="section-heading">Contact</h2>
+        <span class="section-rule"></span>
+      </div>
+    </div>
+    <div class="contact-body reveal reveal-delay-1">
+      <p class="contact-tagline">Let's work together.</p>
+      <p class="contact-sub">Whether you have a role in mind, a project to collaborate on, or just want to chat about tech and design &mdash; my inbox is always open.</p>
+      <a href="/cdn-cgi/l/email-protection#10623e7d716279752224252750777d71797c3e737f7d" class="btn-primary btn-lg">Say Hello &rarr;</a>
+    </div>
+    <div class="contact-info-row reveal reveal-delay-2">
+      <div class="contact-info-item">
+        <span class="contact-info-label">Email</span>
+        <a href="/cdn-cgi/l/email-protection#73015d1e12011a164147464433141e121a1f5d101c1e" class="contact-info-value"><span class="__cf_email__" data-cfemail="2d5f03404c5f44481f19181a6d4a404c4441034e4240">[email&#160;protected]</span></a>
+      </div>
+      <div class="contact-info-divider" aria-hidden="true"></div>
+      <div class="contact-info-item">
+        <span class="contact-info-label">Phone</span>
+        <a href="tel:7325896877" class="contact-info-value">(732) 589-6877</a>
+      </div>
+      <div class="contact-info-divider" aria-hidden="true"></div>
+      <div class="contact-info-item">
+        <span class="contact-info-label">LinkedIn</span>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="contact-info-value">linkedin.com/in/rheaflores</a>
+      </div>
+      <div class="contact-info-divider" aria-hidden="true"></div>
+      <div class="contact-info-item">
+        <span class="contact-info-label">Location</span>
+        <span class="contact-info-value">Dunellen, NJ</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <span class="footer-logo">Rhea<span>.</span></span>
+        <p class="footer-tagline">IT Specialist &middot; Designer &middot; Project Manager</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="/cdn-cgi/l/email-protection#c5b7eba8a4b7aca0f7f1f0f285a2a8a4aca9eba6aaa8">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span class="__cf_email__" data-cfemail="3e4c10535f4c575b0c0a0b097e59535f5752105d5153">[email&#160;protected]</span>
+        </a>
+        <a href="tel:7325896877">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.63a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (732) 589-6877
+        </a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Rhea Flores &middot; All rights reserved</span>
+      <span>Designed &amp; built with care</span>
+    </div>
+  </footer>
+
+  <!-- Floating sidebar navigation -->
+  <nav class="sidenav" aria-label="Page sections">
+    <a href="#about"      class="sidenav-dot" data-target="about">
+      <span class="dot-pip"></span>
+      <span class="dot-label">About</span>
+    </a>
+    <a href="#experience" class="sidenav-dot" data-target="experience">
+      <span class="dot-pip"></span>
+      <span class="dot-label">Experience</span>
+    </a>
+    <a href="#projects"   class="sidenav-dot" data-target="projects">
+      <span class="dot-pip"></span>
+      <span class="dot-label">Projects</span>
+    </a>
+    <a href="#skills"     class="sidenav-dot" data-target="skills">
+      <span class="dot-pip"></span>
+      <span class="dot-label">Skills</span>
+    </a>
+    <a href="#contact"    class="sid
